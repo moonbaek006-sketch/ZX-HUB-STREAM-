@@ -5,7 +5,7 @@ from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 
 # Environment variable से Token लें (Render पर सेट करेंगे)
 TOKEN = os.environ.get('TELEGRAM_BOT_TOKEN', 'YOUR_BOT_TOKEN_HERE')
-IMAGE_URL = "https://cosplaytele.com/wp-content/uploads/2023/11/Umeko-J-cosplay-Yor-Forger-Originall-Outfit-Spy-x-Family-67_result.webp"
+IMAGE_URL = "https://qu.ax/Si1xk"
 BUTTON_URL = "http://t.me/zxhubstream_bot/app"
 
 logging.basicConfig(level=logging.INFO)
